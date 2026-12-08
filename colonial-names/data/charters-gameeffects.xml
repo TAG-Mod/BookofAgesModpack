@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Requirements and modifiers for the Colonial Charter, in the game's own forms:
+  - the trigger counts your Distant Lands settlements the way the Exploration
+    Age's expansionist legacy path does (legacies-gameeffects.xml);
+  - the bonuses go to your Distant Lands settlements, picked out the way the
+    revolution crisis does (narrative-crises-stories-gameeffects.xml).
+  Change an Amount to change a bonus, and the matching text in
+  text/en_us/charters-text.xml.
+-->
+<GameEffects xmlns="GameEffects">
+
+  <!-- Trigger: you hold at least one settlement you founded in the Distant Lands. -->
+  <RequirementSet id="REQSET_TG_CHARTER_NARRATIVE">
+    <Requirement type="REQUIREMENT_PLAYER_HAS_X_SETTLEMENTS">
+      <Argument name="CountPerConqueredSettlement">0</Argument>
+      <Argument name="CountPerOwnSettlement">1</Argument>
+      <Argument name="OnlyDistantlands">true</Argument>
+      <Argument name="RequiredCount">1</Argument>
+    </Requirement>
+  </RequirementSet>
+
+  <!-- Crown Colony: order and investment -->
+  <Modifier id="TG_CHARTER_CROWN_PRODUCTION" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD" run-once="false" permanent="true">
+    <SubjectRequirements>
+      <Requirement type="REQUIREMENT_CITY_IS_DISTANT_LANDS"/>
+    </SubjectRequirements>
+    <Argument name="YieldType">YIELD_PRODUCTION</Argument>
+    <Argument name="Amount">2</Argument>
+  </Modifier>
+  <Modifier id="TG_CHARTER_CROWN_HAPPINESS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD" run-once="false" permanent="true">
+    <SubjectRequirements>
+      <Requirement type="REQUIREMENT_CITY_IS_DISTANT_LANDS"/>
+    </SubjectRequirements>
+    <Argument name="YieldType">YIELD_HAPPINESS</Argument>
+    <Argument name="Amount">1</Argument>
+  </Modifier>
+
+  <!-- Chartered Company: trade -->
+  <Modifier id="TG_CHARTER_COMPANY_GOLD" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD" run-once="false" permanent="true">
+    <SubjectRequirements>
+      <Requirement type="REQUIREMENT_CITY_IS_DISTANT_LANDS"/>
+    </SubjectRequirements>
+    <Argument name="YieldType">YIELD_GOLD</Argument>
+    <Argument name="Amount">4</Argument>
+  </Modifier>
+
+  <!-- Free Settlement: settlers who stay -->
+  <Modifier id="TG_CHARTER_FREE_FOOD" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD" run-once="false" permanent="true">
+    <SubjectRequirements>
+      <Requirement type="REQUIREMENT_CITY_IS_DISTANT_LANDS"/>
+    </SubjectRequirements>
+    <Argument name="YieldType">YIELD_FOOD</Argument>
+    <Argument name="Amount">2</Argument>
+  </Modifier>
+  <Modifier id="TG_CHARTER_FREE_HAPPINESS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD" run-once="false" permanent="true">
+    <SubjectRequirements>
+      <Requirement type="REQUIREMENT_CITY_IS_DISTANT_LANDS"/>
+    </SubjectRequirements>
+    <Argument name="YieldType">YIELD_HAPPINESS</Argument>
+    <Argument name="Amount">2</Argument>
+  </Modifier>
+</GameEffects>

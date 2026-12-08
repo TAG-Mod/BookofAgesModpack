@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="tg-alarm-clock" version="1" xmlns="ModInfo">
+  <Properties>
+    <Name>Alarm Clock</Name>
+    <Description>A circuit-breaker for "one more turn". Ctrl+K sets a named alarm (say, "Washing") to ring after a number of turns, a number of minutes, or at a time on the clock. When it's due it covers the game with a notice that can't be dismissed for five seconds, so you stop and look up. Snooze or dismiss after that. Display only, so safe in multiplayer. Tested with Civ VII 1.5.1.</Description>
+    <Authors>:TAG</Authors>
+    <Package>Mod</Package>
+    <ShowInBrowser>1</ShowInBrowser>
+    <AffectsSavedGames>0</AffectsSavedGames>
+  </Properties>
+  <Dependencies>
+    <Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+  </Dependencies>
+  <ActionCriteria>
+    <Criteria id="always">
+      <AlwaysMet></AlwaysMet>
+    </Criteria>
+  </ActionCriteria>
+  <ActionGroups>
+    <ActionGroup id="tg-alarm-clock-game" scope="game" criteria="always">
+      <Properties>
+        <LoadOrder>9999</LoadOrder>
+      </Properties>
+      <Actions>
+        <UIScripts>
+          <Item>ui/alarm-clock.js</Item>
+        </UIScripts>
+      </Actions>
+    </ActionGroup>
+  </ActionGroups>
+</Mod>

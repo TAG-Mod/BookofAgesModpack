@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Colonial Charter: a narrative event in the Age of Exploration. It fires once,
+  when you first hold a settlement in the Distant Lands, and asks how your
+  colonies will be governed. Each choice gives a permanent bonus to your
+  Distant Lands settlements (and, with Colonial Settlement Names, decides how
+  later colonies are named).
+
+  Laid out like the game's own events (age-exploration/data/narrative-stories.xml,
+  e.g. 3001A-C): the opening story activates automatically when its
+  requirement set is met; the choices are hidden linked stories whose rewards
+  apply when chosen (Activation START).
+-->
+<Database>
+  <Types>
+    <Row Type="NARRATIVE_TG_CHARTER"         Kind="KIND_NARRATIVE_STORY"/>
+    <Row Type="NARRATIVE_TG_CHARTER_CROWN"   Kind="KIND_NARRATIVE_STORY"/>
+    <Row Type="NARRATIVE_TG_CHARTER_COMPANY" Kind="KIND_NARRATIVE_STORY"/>
+    <Row Type="NARRATIVE_TG_CHARTER_FREE"    Kind="KIND_NARRATIVE_STORY"/>
+  </Types>
+
+  <NarrativeStories>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER" Name="LOC_TG_CHARTER_NAME" Description="LOC_TG_CHARTER_DESCRIPTION"
+         Completion="LOC_TG_CHARTER_COMPLETION" StoryTitle="LOC_TG_CHARTER_STORYTITLE" Age="AGE_EXPLORATION"
+         Activation="AUTO" RequirementSetId="REQSET_TG_CHARTER_NARRATIVE" UIActivation="STANDARD"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_CROWN" Name="LOC_TG_CHARTER_CROWN_NAME" Description="LOC_TG_CHARTER_CROWN_DESCRIPTION"
+         Completion="LOC_TG_CHARTER_CROWN_COMPLETION" Age="AGE_EXPLORATION" Activation="LINKED" Hidden="TRUE"
+         RequirementSetId="Met" UIActivation="STANDARD"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_COMPANY" Name="LOC_TG_CHARTER_COMPANY_NAME" Description="LOC_TG_CHARTER_COMPANY_DESCRIPTION"
+         Completion="LOC_TG_CHARTER_COMPANY_COMPLETION" Age="AGE_EXPLORATION" Activation="LINKED" Hidden="TRUE"
+         RequirementSetId="Met" UIActivation="STANDARD"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_FREE" Name="LOC_TG_CHARTER_FREE_NAME" Description="LOC_TG_CHARTER_FREE_DESCRIPTION"
+         Completion="LOC_TG_CHARTER_FREE_COMPLETION" Age="AGE_EXPLORATION" Activation="LINKED" Hidden="TRUE"
+         RequirementSetId="Met" UIActivation="STANDARD"/>
+  </NarrativeStories>
+
+  <NarrativeStory_Links>
+    <Row FromNarrativeStoryType="NARRATIVE_TG_CHARTER" ToNarrativeStoryType="NARRATIVE_TG_CHARTER_CROWN" Priority="0"
+         Name="LOC_TG_CHARTER_CROWN_NAME" Description="LOC_TG_CHARTER_CROWN_DESCRIPTION"/>
+    <Row FromNarrativeStoryType="NARRATIVE_TG_CHARTER" ToNarrativeStoryType="NARRATIVE_TG_CHARTER_COMPANY" Priority="1"
+         Name="LOC_TG_CHARTER_COMPANY_NAME" Description="LOC_TG_CHARTER_COMPANY_DESCRIPTION"/>
+    <Row FromNarrativeStoryType="NARRATIVE_TG_CHARTER" ToNarrativeStoryType="NARRATIVE_TG_CHARTER_FREE" Priority="2"
+         Name="LOC_TG_CHARTER_FREE_NAME" Description="LOC_TG_CHARTER_FREE_DESCRIPTION"/>
+  </NarrativeStory_Links>
+
+  <NarrativeRewards>
+    <Row NarrativeRewardType="TG_CHARTER_CROWN_PRODUCTION" ModifierID="TG_CHARTER_CROWN_PRODUCTION"/>
+    <Row NarrativeRewardType="TG_CHARTER_CROWN_HAPPINESS"  ModifierID="TG_CHARTER_CROWN_HAPPINESS"/>
+    <Row NarrativeRewardType="TG_CHARTER_COMPANY_GOLD"     ModifierID="TG_CHARTER_COMPANY_GOLD"/>
+    <Row NarrativeRewardType="TG_CHARTER_FREE_FOOD"        ModifierID="TG_CHARTER_FREE_FOOD"/>
+    <Row NarrativeRewardType="TG_CHARTER_FREE_HAPPINESS"   ModifierID="TG_CHARTER_FREE_HAPPINESS"/>
+  </NarrativeRewards>
+
+  <NarrativeStory_Rewards>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_CROWN"   NarrativeRewardType="TG_CHARTER_CROWN_PRODUCTION" Activation="START"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_CROWN"   NarrativeRewardType="TG_CHARTER_CROWN_HAPPINESS"  Activation="START"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_COMPANY" NarrativeRewardType="TG_CHARTER_COMPANY_GOLD"     Activation="START"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_FREE"    NarrativeRewardType="TG_CHARTER_FREE_FOOD"        Activation="START"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_FREE"    NarrativeRewardType="TG_CHARTER_FREE_HAPPINESS"   Activation="START"/>
+  </NarrativeStory_Rewards>
+
+  <NarrativeRewardIcons>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_CROWN"   RewardIconType="YIELD_PRODUCTION"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_CROWN"   RewardIconType="YIELD_HAPPINESS"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_COMPANY" RewardIconType="YIELD_GOLD"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_FREE"    RewardIconType="YIELD_FOOD"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_CHARTER_FREE"    RewardIconType="YIELD_HAPPINESS"/>
+  </NarrativeRewardIcons>
+</Database>

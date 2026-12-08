@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="tg-geographic-titles" version="1" xmlns="ModInfo">
+  <Properties>
+    <Name>Geographic Settlement Titles</Name>
+    <Description>New settlements take a title from their surroundings in their civ's language: Port, Fort, Ford, Mount and so on. Applies to other civs' new settlements too. Works alone or alongside Colonial Settlement Names. Single-player. Tested with Civ VII 1.5.1.</Description>
+    <Authors>:TAG</Authors>
+    <Package>Mod</Package>
+    <ShowInBrowser>1</ShowInBrowser>
+    <AffectsSavedGames>0</AffectsSavedGames>
+  </Properties>
+  <Dependencies>
+    <Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+  </Dependencies>
+  <ActionCriteria>
+    <Criteria id="always">
+      <AlwaysMet></AlwaysMet>
+    </Criteria>
+  </ActionCriteria>
+  <ActionGroups>
+    <ActionGroup id="tg-geographic-titles-game" scope="game" criteria="always">
+      <Properties>
+        <LoadOrder>9999</LoadOrder>
+      </Properties>
+      <Actions>
+        <UIScripts>
+          <Item>ui/geographic-titles.js</Item>
+        </UIScripts>
+      </Actions>
+    </ActionGroup>
+  </ActionGroups>
+</Mod>

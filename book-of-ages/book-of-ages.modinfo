@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="tg-book-of-ages" version="1" xmlns="ModInfo">
+  <Properties>
+    <Name>Book of Ages</Name>
+    <Description>Quietly records your empire's history as you play: settlements founded, renamed, won and lost, wonders, wars and treaties (named after the settlements where they happened), and Age transitions, your realm's title as it grows from chiefdom to empire, your ruler's epithets and successions, the age's crisis, great voyages, and an almanac of the world's greatest cities. Your commanders take the names of your civ's famous generals and admirals. Modern Age turns open with a newspaper front page. Also records the map you have discovered for a turn-by-turn replay. Open it from the tab on the right of the screen and export a readable "History of the ___ Empire". To replay a game outside Civ VII: in the panel choose Tools, then Export history, then double-click "Open Book of Ages Reader" in this mod's reader folder before you next start the game (or drop UI.log, in %LOCALAPPDATA%\Firaxis Games\Sid Meier's Civilization VII\Logs, on "Book of Ages Reader" there). The reader folder: from the Steam Workshop, Steam\steamapps\workshop\content\1295660, then the folder named with the number in this mod's Workshop page address, then book-of-ages\reader; installed by hand, %LOCALAPPDATA%\Firaxis Games\Sid Meier's Civilization VII\Mods\book-of-ages\reader. Single-player. Tested with Civ VII 1.5.1.</Description>
+    <Authors>:TAG</Authors>
+    <Package>Mod</Package>
+    <ShowInBrowser>1</ShowInBrowser>
+    <AffectsSavedGames>0</AffectsSavedGames>
+  </Properties>
+  <Dependencies>
+    <Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+  </Dependencies>
+  <ActionCriteria>
+    <Criteria id="always">
+      <AlwaysMet></AlwaysMet>
+    </Criteria>
+  </ActionCriteria>
+  <ActionGroups>
+    <ActionGroup id="tg-book-of-ages-game" scope="game" criteria="always">
+      <Properties>
+        <LoadOrder>9999</LoadOrder>
+      </Properties>
+      <Actions>
+        <UIScripts>
+          <Item>ui/book-of-ages.js</Item>
+        </UIScripts>
+      </Actions>
+    </ActionGroup>
+  </ActionGroups>
+</Mod>

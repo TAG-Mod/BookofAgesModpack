@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <EnglishText>
+    <!-- Pop-up -->
+    <Row Tag="LOC_TG_CHARTER_NAME"><Text>Colonial Charter</Text></Row>
+    <Row Tag="LOC_TG_CHARTER_DESCRIPTION"><Text>Decide how our settlements across the sea will be governed.</Text></Row>
+    <Row Tag="LOC_TG_CHARTER_STORYTITLE"><Text>A Charter for the New Lands</Text></Row>
+    <Row Tag="LOC_TG_CHARTER_COMPLETION"><Text>Word has come back across the ocean: our first settlement in the distant lands stands. Before more ships sail, the court must decide under whose authority they go. Will the colonies answer to the crown, to the merchants who pay for the voyages, or to the settlers themselves?</Text></Row>
+
+    <!-- Crown Colony -->
+    <Row Tag="LOC_TG_CHARTER_CROWN_NAME"><Text>Crown Colony</Text></Row>
+    <Row Tag="LOC_TG_CHARTER_CROWN_DESCRIPTION"><Text>Settlements in Distant Lands gain +2[icon:YIELD_PRODUCTION] Production and +1[icon:YIELD_HAPPINESS] Happiness. New colonies take official names.</Text></Row>
+    <Row Tag="LOC_TG_CHARTER_CROWN_COMPLETION"><Text>Governors will be appointed and royal standards raised. The colonies will be extensions of the realm, built to last.</Text></Row>
+
+    <!-- Chartered Company -->
+    <Row Tag="LOC_TG_CHARTER_COMPANY_NAME"><Text>Chartered Company</Text></Row>
+    <Row Tag="LOC_TG_CHARTER_COMPANY_DESCRIPTION"><Text>Settlements in Distant Lands gain +4[icon:YIELD_GOLD] Gold. New colonies are named as company trading posts.</Text></Row>
+    <Row Tag="LOC_TG_CHARTER_COMPANY_COMPLETION"><Text>The merchants have their monopoly, and the treasury its share. Forts and factories will rise along every promising shore.</Text></Row>
+
+    <!-- Free Settlement -->
+    <Row Tag="LOC_TG_CHARTER_FREE_NAME"><Text>Free Settlement</Text></Row>
+    <Row Tag="LOC_TG_CHARTER_FREE_DESCRIPTION"><Text>Settlements in Distant Lands gain +2[icon:YIELD_FOOD] Food and +2[icon:YIELD_HAPPINESS] Happiness. New colonies are named after the homeland towns their settlers left.</Text></Row>
+    <Row Tag="LOC_TG_CHARTER_FREE_COMPLETION"><Text>Let any family willing to make the crossing take land and govern themselves. They will name their new homes after the old ones.</Text></Row>
+    <!-- The Future of the Colonies (Modern Age) -->
+    <Row Tag="LOC_TG_MCHARTER_NAME"><Text>The Future of the Colonies</Text></Row>
+    <Row Tag="LOC_TG_MCHARTER_DESCRIPTION"><Text>Decide how our lands across the sea will stand with the realm in the new age.</Text></Row>
+    <Row Tag="LOC_TG_MCHARTER_STORYTITLE"><Text>The Colonies Come of Age</Text></Row>
+    <Row Tag="LOC_TG_MCHARTER_COMPLETION"><Text>A new age has come, and our settlements across the sea have outgrown the charters that founded them. Their people ask a question the old charters never answered: will they be ruled from home, made part of the realm itself, or set free to stand beside it?</Text></Row>
+
+    <!-- Dominion -->
+    <Row Tag="LOC_TG_MCHARTER_DOMINION_NAME"><Text>Dominion</Text></Row>
+    <Row Tag="LOC_TG_MCHARTER_DOMINION_DESCRIPTION"><Text>Settlements in Distant Lands gain +2[icon:YIELD_CULTURE] Culture and +2[icon:YIELD_HAPPINESS] Happiness. New colonies are named after homeland towns.</Text></Row>
+    <Row Tag="LOC_TG_MCHARTER_DOMINION_COMPLETION"><Text>Let the colonies govern themselves, bound to the crown by loyalty rather than by governors. They will stand on their own feet, and stand with us.</Text></Row>
+
+    <!-- Integration -->
+    <Row Tag="LOC_TG_MCHARTER_INTEGRATION_NAME"><Text>Integration</Text></Row>
+    <Row Tag="LOC_TG_MCHARTER_INTEGRATION_DESCRIPTION"><Text>Settlements in Distant Lands gain +3[icon:YIELD_PRODUCTION] Production and +1[icon:YIELD_HAPPINESS] Happiness. New colonies take official names.</Text></Row>
+    <Row Tag="LOC_TG_MCHARTER_INTEGRATION_COMPLETION"><Text>The colonies will be colonies no longer, but provinces of the realm, with the same laws, the same roads and the same voice as the homeland.</Text></Row>
+
+    <!-- Commonwealth -->
+    <Row Tag="LOC_TG_MCHARTER_COMMONWEALTH_NAME"><Text>Commonwealth</Text></Row>
+    <Row Tag="LOC_TG_MCHARTER_COMMONWEALTH_DESCRIPTION"><Text>Settlements in Distant Lands gain +3[icon:YIELD_GOLD] Gold and +2[icon:YIELD_SCIENCE] Science. New colonies take official names.</Text></Row>
+    <Row Tag="LOC_TG_MCHARTER_COMMONWEALTH_COMPLETION"><Text>Let the lands across the sea become nations of their own, joined with us in a commonwealth of equals, trading and learning together.</Text></Row>
+  </EnglishText>
+</Database>

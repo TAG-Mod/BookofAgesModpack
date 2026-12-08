@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="tg-colonial-names" version="1" xmlns="ModInfo">
+  <Properties>
+    <Name>Colonial Settlement Names</Name>
+    <Description>Settlements you found in Distant Lands get colonial-style names instead of the next name on your civ's list. In the Age of Exploration your first colony brings a Colonial Charter event: Crown Colony (+2 Production, +1 Happiness in Distant Lands settlements), Chartered Company (+4 Gold) or Free Settlement (+2 Food, +2 Happiness), which also shapes how later colonies are named; in the Modern Age a second charter decides the colonies' future: Dominion (+2 Culture, +2 Happiness), Integration (+3 Production, +1 Happiness) or Commonwealth (+3 Gold, +2 Science). The charter adds gameplay, so the mod applies to games started (or saved) with it. Other civs' colonies get colonial names too where the game allows it. Single-player. Tested with Civ VII 1.5.1.</Description>
+    <Authors>:TAG</Authors>
+    <Package>Mod</Package>
+    <ShowInBrowser>1</ShowInBrowser>
+    <!-- 1 because the Colonial Charter adds gameplay (an event with bonuses):
+         it applies to games started or saved with the mod, and those saves need it. -->
+    <AffectsSavedGames>1</AffectsSavedGames>
+  </Properties>
+  <Dependencies>
+    <Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+  </Dependencies>
+  <ActionCriteria>
+    <Criteria id="always">
+      <AlwaysMet></AlwaysMet>
+    </Criteria>
+    <Criteria id="age-exploration">
+      <AgeInUse>AGE_EXPLORATION</AgeInUse>
+    </Criteria>
+    <Criteria id="age-modern">
+      <AgeInUse>AGE_MODERN</AgeInUse>
+    </Criteria>
+  </ActionCriteria>
+  <ActionGroups>
+    <ActionGroup id="tg-colonial-names-game" scope="game" criteria="always">
+      <Properties>
+        <LoadOrder>9999</LoadOrder>
+      </Properties>
+      <Actions>
+        <UIScripts>
+          <Item>ui/colonial-names.js</Item>
+        </UIScripts>
+        <UpdateText>
+          <Item>text/en_us/charters-text.xml</Item>
+        </UpdateText>
+      </Actions>
+    </ActionGroup>
+    <!-- The Colonial Charter event, in the Age of Exploration. -->
+    <ActionGroup id="tg-colonial-charter-exploration" scope="game" criteria="age-exploration">
+      <Properties>
+        <LoadOrder>9999</LoadOrder>
+      </Properties>
+      <Actions>
+        <UpdateDatabase>
+          <Item>data/charters.xml</Item>
+          <Item>data/charters-gameeffects.xml</Item>
+        </UpdateDatabase>
+      </Actions>
+    </ActionGroup>
+    <!-- The Future of the Colonies, the second charter, in the Modern Age. -->
+    <ActionGroup id="tg-colonial-charter-modern" scope="game" criteria="age-modern">
+      <Properties>
+        <LoadOrder>9999</LoadOrder>
+      </Properties>
+      <Actions>
+        <UpdateDatabase>
+          <Item>data/charters-modern.xml</Item>
+          <Item>data/charters-modern-gameeffects.xml</Item>
+        </UpdateDatabase>
+      </Actions>
+    </ActionGroup>
+  </ActionGroups>
+</Mod>

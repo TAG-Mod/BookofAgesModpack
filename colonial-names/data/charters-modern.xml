@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The Future of the Colonies: a narrative event in the Modern Age, the second
+  charter. It fires once, when you hold a settlement in the Distant Lands in
+  the Modern Age, and asks how the colonies will stand with the realm. Each
+  choice gives a permanent bonus to your Distant Lands settlements (and, with
+  Colonial Settlement Names, decides how colonies founded in this age are
+  named; with Named Regions, the title their lands carry on the map).
+
+  Laid out exactly as the Age of Exploration's charter (charters.xml).
+-->
+<Database>
+  <Types>
+    <Row Type="NARRATIVE_TG_MCHARTER"              Kind="KIND_NARRATIVE_STORY"/>
+    <Row Type="NARRATIVE_TG_MCHARTER_DOMINION"     Kind="KIND_NARRATIVE_STORY"/>
+    <Row Type="NARRATIVE_TG_MCHARTER_INTEGRATION"  Kind="KIND_NARRATIVE_STORY"/>
+    <Row Type="NARRATIVE_TG_MCHARTER_COMMONWEALTH" Kind="KIND_NARRATIVE_STORY"/>
+  </Types>
+
+  <NarrativeStories>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER" Name="LOC_TG_MCHARTER_NAME" Description="LOC_TG_MCHARTER_DESCRIPTION"
+         Completion="LOC_TG_MCHARTER_COMPLETION" StoryTitle="LOC_TG_MCHARTER_STORYTITLE" Age="AGE_MODERN"
+         Activation="AUTO" RequirementSetId="REQSET_TG_MCHARTER_NARRATIVE" UIActivation="STANDARD"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_DOMINION" Name="LOC_TG_MCHARTER_DOMINION_NAME" Description="LOC_TG_MCHARTER_DOMINION_DESCRIPTION"
+         Completion="LOC_TG_MCHARTER_DOMINION_COMPLETION" Age="AGE_MODERN" Activation="LINKED" Hidden="TRUE"
+         RequirementSetId="Met" UIActivation="STANDARD"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_INTEGRATION" Name="LOC_TG_MCHARTER_INTEGRATION_NAME" Description="LOC_TG_MCHARTER_INTEGRATION_DESCRIPTION"
+         Completion="LOC_TG_MCHARTER_INTEGRATION_COMPLETION" Age="AGE_MODERN" Activation="LINKED" Hidden="TRUE"
+         RequirementSetId="Met" UIActivation="STANDARD"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_COMMONWEALTH" Name="LOC_TG_MCHARTER_COMMONWEALTH_NAME" Description="LOC_TG_MCHARTER_COMMONWEALTH_DESCRIPTION"
+         Completion="LOC_TG_MCHARTER_COMMONWEALTH_COMPLETION" Age="AGE_MODERN" Activation="LINKED" Hidden="TRUE"
+         RequirementSetId="Met" UIActivation="STANDARD"/>
+  </NarrativeStories>
+
+  <NarrativeStory_Links>
+    <Row FromNarrativeStoryType="NARRATIVE_TG_MCHARTER" ToNarrativeStoryType="NARRATIVE_TG_MCHARTER_DOMINION" Priority="0"
+         Name="LOC_TG_MCHARTER_DOMINION_NAME" Description="LOC_TG_MCHARTER_DOMINION_DESCRIPTION"/>
+    <Row FromNarrativeStoryType="NARRATIVE_TG_MCHARTER" ToNarrativeStoryType="NARRATIVE_TG_MCHARTER_INTEGRATION" Priority="1"
+         Name="LOC_TG_MCHARTER_INTEGRATION_NAME" Description="LOC_TG_MCHARTER_INTEGRATION_DESCRIPTION"/>
+    <Row FromNarrativeStoryType="NARRATIVE_TG_MCHARTER" ToNarrativeStoryType="NARRATIVE_TG_MCHARTER_COMMONWEALTH" Priority="2"
+         Name="LOC_TG_MCHARTER_COMMONWEALTH_NAME" Description="LOC_TG_MCHARTER_COMMONWEALTH_DESCRIPTION"/>
+  </NarrativeStory_Links>
+
+  <NarrativeRewards>
+    <Row NarrativeRewardType="TG_MCHARTER_DOMINION_CULTURE"      ModifierID="TG_MCHARTER_DOMINION_CULTURE"/>
+    <Row NarrativeRewardType="TG_MCHARTER_DOMINION_HAPPINESS"    ModifierID="TG_MCHARTER_DOMINION_HAPPINESS"/>
+    <Row NarrativeRewardType="TG_MCHARTER_INTEGRATION_PRODUCTION" ModifierID="TG_MCHARTER_INTEGRATION_PRODUCTION"/>
+    <Row NarrativeRewardType="TG_MCHARTER_INTEGRATION_HAPPINESS" ModifierID="TG_MCHARTER_INTEGRATION_HAPPINESS"/>
+    <Row NarrativeRewardType="TG_MCHARTER_COMMONWEALTH_GOLD"     ModifierID="TG_MCHARTER_COMMONWEALTH_GOLD"/>
+    <Row NarrativeRewardType="TG_MCHARTER_COMMONWEALTH_SCIENCE"  ModifierID="TG_MCHARTER_COMMONWEALTH_SCIENCE"/>
+  </NarrativeRewards>
+
+  <NarrativeStory_Rewards>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_DOMINION"     NarrativeRewardType="TG_MCHARTER_DOMINION_CULTURE"      Activation="START"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_DOMINION"     NarrativeRewardType="TG_MCHARTER_DOMINION_HAPPINESS"    Activation="START"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_INTEGRATION"  NarrativeRewardType="TG_MCHARTER_INTEGRATION_PRODUCTION" Activation="START"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_INTEGRATION"  NarrativeRewardType="TG_MCHARTER_INTEGRATION_HAPPINESS" Activation="START"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_COMMONWEALTH" NarrativeRewardType="TG_MCHARTER_COMMONWEALTH_GOLD"     Activation="START"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_COMMONWEALTH" NarrativeRewardType="TG_MCHARTER_COMMONWEALTH_SCIENCE"  Activation="START"/>
+  </NarrativeStory_Rewards>
+
+  <NarrativeRewardIcons>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_DOMINION"     RewardIconType="YIELD_CULTURE"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_DOMINION"     RewardIconType="YIELD_HAPPINESS"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_INTEGRATION"  RewardIconType="YIELD_PRODUCTION"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_INTEGRATION"  RewardIconType="YIELD_HAPPINESS"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_COMMONWEALTH" RewardIconType="YIELD_GOLD"/>
+    <Row NarrativeStoryType="NARRATIVE_TG_MCHARTER_COMMONWEALTH" RewardIconType="YIELD_SCIENCE"/>
+  </NarrativeRewardIcons>
+</Database>

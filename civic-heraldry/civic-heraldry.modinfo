@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="tg-civic-heraldry" version="1" xmlns="ModInfo">
+  <Properties>
+    <Name>Civic Heraldry</Name>
+    <Description>Cities bear arms. When a settlement becomes a city it is granted a coat of arms: one named after a famous real city takes that city's arms (a "New" city with a difference), the rest are drawn from what lies around them (the sea, rivers, mountains, forests, horses...) in their civ's colours. The arms appear beside the name on the city's banner, and Ctrl+J opens the Armorial. Shields take the shape of the civ and the age. Towns don't bear arms. Works with Book of Ages, which records each grant. Display only, so safe in multiplayer. Tested with Civ VII 1.5.1.</Description>
+    <Authors>:TAG</Authors>
+    <Package>Mod</Package>
+    <ShowInBrowser>1</ShowInBrowser>
+    <AffectsSavedGames>0</AffectsSavedGames>
+  </Properties>
+  <Dependencies>
+    <Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+  </Dependencies>
+  <ActionCriteria>
+    <Criteria id="always">
+      <AlwaysMet></AlwaysMet>
+    </Criteria>
+  </ActionCriteria>
+  <ActionGroups>
+    <ActionGroup id="tg-civic-heraldry-game" scope="game" criteria="always">
+      <Properties>
+        <LoadOrder>9999</LoadOrder>
+      </Properties>
+      <Actions>
+        <UIScripts>
+          <Item>ui/arms.js</Item>
+          <Item>ui/civic-heraldry.js</Item>
+        </UIScripts>
+      </Actions>
+    </ActionGroup>
+  </ActionGroups>
+</Mod>

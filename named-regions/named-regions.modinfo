@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="tg-named-regions" version="1" xmlns="ModInfo">
+  <Properties>
+    <Name>Named Regions</Name>
+    <Description>As you discover them, mountain ranges, seas, oceans, lakes, deserts, forests, continents and islands are named in your civ's language and labelled on the map like an atlas. Long roads between your settlements are named too. Wonders are labelled with their year, sunken warships leave named wrecks, razed settlements leave ruins, floods and storms are named, your settlements show their founding year, and the lettering changes with the age. Ctrl+L shows or hides the labels, Ctrl+B just the battlefields, Ctrl+P opens an atlas view for screenshots, Ctrl+N lets you name a place yourself. Works with Book of Ages. Single-player. Tested with Civ VII 1.5.1.</Description>
+    <Authors>:TAG</Authors>
+    <Package>Mod</Package>
+    <ShowInBrowser>1</ShowInBrowser>
+    <AffectsSavedGames>0</AffectsSavedGames>
+  </Properties>
+  <Dependencies>
+    <Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+  </Dependencies>
+  <ActionCriteria>
+    <Criteria id="always">
+      <AlwaysMet></AlwaysMet>
+    </Criteria>
+  </ActionCriteria>
+  <ActionGroups>
+    <ActionGroup id="tg-named-regions-game" scope="game" criteria="always">
+      <Properties>
+        <LoadOrder>9999</LoadOrder>
+      </Properties>
+      <Actions>
+        <UIScripts>
+          <Item>ui/named-regions.js</Item>
+        </UIScripts>
+      </Actions>
+    </ActionGroup>
+  </ActionGroups>
+</Mod>
